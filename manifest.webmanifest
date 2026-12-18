@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "私人藏書室",
+  "short_name": "藏書室",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://drive.google.com/thumbnail?id=1nUXydyEPpnqwfJ7p8_0EZiyiocw0lIBE&sz=w512",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

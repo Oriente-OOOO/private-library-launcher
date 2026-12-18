@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="私人藏書室">
+  <link rel="apple-touch-icon" sizes="512x512" href="https://drive.google.com/thumbnail?id=1nUXydyEPpnqwfJ7p8_0EZiyiocw0lIBE&sz=w512">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <title>私人藏書室</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: #000; color: #eee; }
+    body { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center;
+           font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; }
+    main { text-align: center; padding: 28px; }
+    img { width: 104px; height: 104px; object-fit: cover; border-radius: 22px; }
+    p { color: #aaa; font-size: 14px; margin: 22px 0; }
+    a { display: inline-block; color: #111; background: #d8c18a; text-decoration: none;
+         padding: 13px 24px; border-radius: 999px; font-weight: 600; }
+  </style>
+  <script>
+    const destination = "https://script.google.com/macros/s/AKfycbzR2wiksLvMO-PXFRGe3kJKFXVBalFn_-y6_Z_3KyXeuPWIXO1e12UUGdw9pG_BGfqU7g/exec";
+    window.addEventListener("load", () => {
+      // Replace this launcher in the current web-app window rather than opening a new tab.
+      window.location.replace(destination);
+    });
+  </script>
+</head>
+<body>
+  <main>
+    <img src="https://drive.google.com/thumbnail?id=1nUXydyEPpnqwfJ7p8_0EZiyiocw0lIBE&sz=w512" alt="">
+    <p>正在開啟私人藏書室…</p>
+    <a href="https://script.google.com/macros/s/AKfycbzR2wiksLvMO-PXFRGe3kJKFXVBalFn_-y6_Z_3KyXeuPWIXO1e12UUGdw9pG_BGfqU7g/exec">如果沒有自動開啟，請點這裡</a>
+  </main>
+</body>
+</html>
